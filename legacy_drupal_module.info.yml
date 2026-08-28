@@ -1,0 +1,5 @@
+name: legacy_drupal_module
+type: module
+description: legacy_drupal_module
+package: Custom
+core_version_requirement: ^10

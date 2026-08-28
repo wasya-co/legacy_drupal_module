@@ -1,0 +1,10 @@
+
+layout_onecol_maxwidth:
+  label: onecol_maxwidth
+  category: 'Custom'
+  template: templates/layout/layout--onecol-maxwidth
+  icon_map:
+    - [main]
+  regions:
+    main:
+      label: Main
