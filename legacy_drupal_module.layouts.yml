@@ -8,3 +8,15 @@ layout_onecol_maxwidth:
   regions:
     main:
       label: Main
+
+layout_twocol_maxwidth:
+  label: 'twocol_maxwidth'
+  category: 'Custom'
+  template: templates/layout/layout--twocol-maxwidth
+  icon_map:
+    - [first, second]
+  regions:
+    first:
+      label: First
+    second:
+      label: Second
